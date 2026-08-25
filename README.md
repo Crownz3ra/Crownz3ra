@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full-stack developer and Mechanical Engineering student at UFPI, focused on building web applications using JavaScript, HTML, and CSS.
+Full-stack developer and Mechanical Engineering student at UFPI, focused on programming to help on mechanical engineering and building web applications using JavaScript, HTML, and CSS.
 
 
 ## 🌐 Socials:
